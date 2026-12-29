@@ -1,0 +1,26 @@
+# HA-Grid parameters used in the CARLA Town10HD experiments (6 x Scout Mini), Table I.
+
+# Grid
+map_resolution: 0.1        # r [m]
+map_width: 100.0           # W [m], grid centered on the global-frame origin
+map_height: 100.0          # H [m]
+
+# Point classification g(.)
+ground_seg_method: height  # height (paper) | ransac | pmf | local_plane | csf
+min_z: -1.5                # z_min [m], sensor-centered z
+max_z: 2.0                 # z_max [m]
+sensor_height: 0.80        # h_s [m], shared by the fleet; height above ground = z + h_s
+voxel_leaf_size: 0.05      # l [m]
+obstacle_threshold: 0.25   # tau_o [m]
+max_obstacle_height: 1.5   # tau_max [m], points above are ignored (overhangs, canopy)
+
+# Maintenance and publication
+dynamic_update_radius: 3.0 # R_u [m], scan-gated clearing radius around each vehicle
+dynamic_update_period: 0.2 # T_u [s], clearing period
+robot_clear_radius: 0.6    # r_clr [m], footprint clearing radius
+publish_rate: 1.0          # f_pub [Hz]
+scan_admission_period: 0.2 # T_a [s], per-vehicle scan admission period (<= 0: 1/f_pub, legacy)
+scan_gate_mode: per_robot  # per_robot | shared (legacy)
+scan_pose_sync: true       # true: veto projected with the pose at scan admission; false: latest pose (legacy)
+publish_strict: false      # true: also skip a publication if < 1/f_pub since the last one (legacy)
+maintenance_mode: scan_gated # scan_gated (HA-Grid) | none | decay | expiry

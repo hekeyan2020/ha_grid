@@ -1,0 +1,34 @@
+<launch>
+  <!-- HA-Grid. Algorithm parameters (Table I of the paper) are loaded from a YAML file;
+       topics and frames are set here so the node can be attached to any SLAM / C-SLAM stack. -->
+
+  <arg name="config" default="$(find pointcloud_to_2d_grid)/config/carla_town10hd.yaml" />
+
+  <!-- Map stream: registered point clouds (e.g. per-scan registered clouds from C-SLAM). -->
+  <arg name="map_pointcloud_topic" default="/cloud_registered" />
+  <!-- Output grid, consumed by the static layer of every vehicle's move_base costmaps. -->
+  <arg name="grid_topic" default="/projected_map" />
+  <!-- Shared map frame. Map clouds and poses are transformed into it with tf2. -->
+  <arg name="global_frame" default="map" />
+
+  <!-- Fleet: 1 to 6 vehicles. Per-vehicle topics are given as comma-separated lists or as
+       templates in which {i} is replaced by 1..robot_count. Templates are expanded only when
+       robot_count > 1; with a single vehicle, pass literal topic names. -->
+  <arg name="robot_count" default="3" />
+  <arg name="pose_topic" default="/robot{i}/odom" />
+  <arg name="realtime_pointcloud_topic" default="/robot{i}/points" />
+  <arg name="pose_topics" default="" />
+  <arg name="realtime_pointcloud_topics" default="" />
+
+  <node pkg="pointcloud_to_2d_grid" type="pointcloud_to_2d_grid" name="ha_grid" output="screen" respawn="true">
+    <rosparam command="load" file="$(arg config)" />
+    <param name="map_pointcloud_topic" value="$(arg map_pointcloud_topic)" />
+    <param name="grid_topic" value="$(arg grid_topic)" />
+    <param name="global_frame" value="$(arg global_frame)" />
+    <param name="robot_count" value="$(arg robot_count)" />
+    <param name="pose_topic" value="$(arg pose_topic)" />
+    <param name="realtime_pointcloud_topic" value="$(arg realtime_pointcloud_topic)" />
+    <param name="pose_topics" value="$(arg pose_topics)" />
+    <param name="realtime_pointcloud_topics" value="$(arg realtime_pointcloud_topics)" />
+  </node>
+</launch>

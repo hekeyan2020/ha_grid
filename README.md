@@ -34,9 +34,11 @@ listed below, so it can be attached to any SLAM or C-SLAM system that provides t
 
 ## Build
 
+The public repository currently distributes the source as a zip archive. Download that archive, unzip it, and place the package directory at `~/ha_ws/src/ha_grid`.
+
 ```bash
-mkdir -p ~/ha_ws/src && cd ~/ha_ws/src
-git clone https://github.com/hekeyan2020/ha_grid.git
+mkdir -p ~/ha_ws/src
+# unzip the downloaded archive so that the package is ~/ha_ws/src/ha_grid
 cd ~/ha_ws
 rosdep install --from-paths src --ignore-src -y
 catkin_make -DCMAKE_BUILD_TYPE=Release
@@ -75,7 +77,7 @@ Values below are those used in the paper (Table I). Ready-to-use files are in `c
 | Parameter | Symbol | CARLA | Field | Meaning |
 |---|---|---|---|---|
 | `map_resolution` | $r$ | 0.1 m | 0.1 m | cell size |
-| `map_width`, `map_height` | $W, H$ | 100 m | 100 m | grid extent |
+| `map_width`, `map_height` | $W, H$ | 100 m | 100 m | grid extent; CARLA navigation and pedestrian trials used 120 m |
 | `min_z`, `max_z` | $z_{\min}, z_{\max}$ | -1.5 / 2.0 m | -1.5 / 2.0 m | height gate (sensor frame) |
 | `sensor_height` | $h_s$ | 0.80 m | 0.47 m | LiDAR mounting height |
 | `ground_seg_method` | $g(\cdot)$ | `height` | `height` | point classifier |

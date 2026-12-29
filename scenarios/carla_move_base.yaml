@@ -1,0 +1,93 @@
+# Planner configuration shared by all occupancy methods (CARLA, Scout Mini).
+# The costmaps contain only the evaluated OccupancyGrid (/projected_map, frame robot1) and its inflation;
+# there is no raw-LiDAR obstacle layer. Unknown cells are treated as free for every method.
+base_global_planner: navfn/NavfnROS
+base_local_planner: dwa_local_planner/DWAPlannerROS
+controller_frequency: 5.0
+planner_frequency: 1.0
+planner_patience: 3.0
+controller_patience: 5.0
+oscillation_timeout: 0.0
+recovery_behavior_enabled: false
+clearing_rotation_allowed: false
+shutdown_costmaps: false
+max_planning_retries: 2
+
+global_costmap:
+  global_frame: robot1
+  update_frequency: 2.0
+  publish_frequency: 1.0
+  transform_tolerance: 1.0
+  rolling_window: false
+  track_unknown_space: false
+  robot_radius: 0.5
+  plugins:
+    - {name: static_layer, type: "costmap_2d::StaticLayer"}
+    - {name: inflation_layer, type: "costmap_2d::InflationLayer"}
+  static_layer:
+    map_topic: /projected_map
+    subscribe_to_updates: false
+    first_map_only: false
+    track_unknown_space: false
+    trinary_costmap: true
+    lethal_cost_threshold: 65
+  inflation_layer:
+    inflation_radius: 0.85
+    cost_scaling_factor: 5.0
+
+local_costmap:
+  global_frame: robot1
+  update_frequency: 5.0
+  publish_frequency: 2.0
+  transform_tolerance: 1.0
+  rolling_window: true
+  width: 10.0
+  height: 10.0
+  resolution: 0.1
+  track_unknown_space: false
+  robot_radius: 0.5
+  plugins:
+    - {name: static_layer, type: "costmap_2d::StaticLayer"}
+    - {name: inflation_layer, type: "costmap_2d::InflationLayer"}
+  static_layer:
+    map_topic: /projected_map
+    subscribe_to_updates: false
+    first_map_only: false
+    track_unknown_space: false
+    trinary_costmap: true
+    lethal_cost_threshold: 65
+  inflation_layer:
+    inflation_radius: 0.85
+    cost_scaling_factor: 5.0
+
+NavfnROS:
+  allow_unknown: true
+  default_tolerance: 0.5
+
+DWAPlannerROS:
+  max_vel_x: 1.0
+  min_vel_x: 0.0
+  max_vel_y: 0.0
+  min_vel_y: 0.0
+  max_vel_trans: 1.0
+  min_vel_trans: 0.05
+  max_vel_theta: 1.0
+  min_vel_theta: 0.2
+  acc_lim_x: 1.0
+  acc_lim_y: 0.0
+  acc_lim_trans: 1.0
+  acc_lim_theta: 2.0
+  xy_goal_tolerance: 0.3
+  yaw_goal_tolerance: 6.28
+  latch_xy_goal_tolerance: true
+  sim_time: 2.0
+  sim_granularity: 0.05
+  vx_samples: 10
+  vy_samples: 1
+  vth_samples: 20
+  path_distance_bias: 32.0
+  goal_distance_bias: 20.0
+  occdist_scale: 0.02
+  forward_point_distance: 0.325
+  holonomic_robot: false
+  use_dwa: true

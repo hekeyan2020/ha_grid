@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>pointcloud_to_2d_grid</name>
+  <version>1.0.0</version>
+  <description>
+    HA-Grid: a shared 2D occupancy grid for multi-vehicle navigation. A fused,
+    registered map point cloud is height-classified and accumulated with
+    hysteresis; each vehicle's current scan clears stale obstacle cells within a
+    local radius; the grid is published at a fixed rate for move_base costmaps.
+  </description>
+
+  <maintainer email="hekeyan@zju.edu.cn">Keyan He</maintainer>
+  <author email="hekeyan@zju.edu.cn">Keyan He</author>
+  <license>BSD-3-Clause</license>
+  <url type="repository">https://github.com/hekeyan2020/ha_grid</url>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>pcl_ros</depend>
+  <depend>pcl_conversions</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+</package>

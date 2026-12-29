@@ -1,0 +1,62 @@
+<launch>
+  <!-- HA-Grid offline experiment: Table I defaults; map stream = relayed registered scans (/hagrid/map_in, frame robot1);
+       poses = /hagrid/pose{i} (relayed C-SLAM global odometry, optionally perturbed). -->
+  <param name="use_sim_time" value="true"/>
+  <arg name="robot_count" default="3"/>
+  <arg name="pose_topics"/>
+  <arg name="scan_topics"/>
+  <arg name="map_width" default="100.0"/>
+  <arg name="map_resolution" default="0.1"/>
+  <arg name="sensor_height" default="0.38"/>
+  <arg name="ground_seg_method" default="height"/>
+  <arg name="voxel_leaf_size" default="0.05"/>
+  <arg name="obstacle_threshold" default="0.25"/>
+  <arg name="max_obstacle_height" default="1.5"/>
+  <arg name="min_z" default="-1.5"/>
+  <arg name="max_z" default="2.0"/>
+  <arg name="robot_clear_radius" default="0.6"/>
+  <arg name="dynamic_update_radius" default="3.0"/>
+  <arg name="dynamic_update_period" default="0.2"/>
+  <arg name="publish_rate" default="1.0"/>
+  <arg name="maintenance_mode" default="scan_gated"/>
+  <arg name="t_decay" default="5.0"/>
+  <arg name="t_expiry" default="5.0"/>
+  <arg name="veto_dilation_cells" default="0"/>
+  <arg name="profile_csv" default=""/>
+  <arg name="scan_gate_mode" default="shared"/>
+  <arg name="scan_pose_sync" default="false"/>
+  <arg name="scan_admission_period" default="-1"/>
+  <arg name="publish_strict" default="true"/>
+
+  <node pkg="pointcloud_to_2d_grid" type="pointcloud_to_2d_grid" name="pointcloud_to_2d_grid" output="log">
+    <param name="map_pointcloud_topic" value="/hagrid/map_in"/>
+    <param name="grid_topic" value="/projected_map"/>
+    <param name="global_frame" value="robot1"/>
+    <param name="robot_count" value="$(arg robot_count)"/>
+    <param name="pose_topics" value="$(arg pose_topics)"/>
+    <param name="realtime_pointcloud_topics" value="$(arg scan_topics)"/>
+    <param name="map_resolution" value="$(arg map_resolution)"/>
+    <param name="map_width" value="$(arg map_width)"/>
+    <param name="map_height" value="$(arg map_width)"/>
+    <param name="min_z" value="$(arg min_z)"/>
+    <param name="max_z" value="$(arg max_z)"/>
+    <param name="sensor_height" value="$(arg sensor_height)"/>
+    <param name="ground_seg_method" value="$(arg ground_seg_method)"/>
+    <param name="voxel_leaf_size" value="$(arg voxel_leaf_size)"/>
+    <param name="obstacle_threshold" value="$(arg obstacle_threshold)"/>
+    <param name="max_obstacle_height" value="$(arg max_obstacle_height)"/>
+    <param name="robot_clear_radius" value="$(arg robot_clear_radius)"/>
+    <param name="dynamic_update_radius" value="$(arg dynamic_update_radius)"/>
+    <param name="dynamic_update_period" value="$(arg dynamic_update_period)"/>
+    <param name="publish_rate" value="$(arg publish_rate)"/>
+    <param name="maintenance_mode" value="$(arg maintenance_mode)"/>
+    <param name="t_decay" value="$(arg t_decay)"/>
+    <param name="t_expiry" value="$(arg t_expiry)"/>
+    <param name="veto_dilation_cells" value="$(arg veto_dilation_cells)"/>
+    <param name="profile_csv" value="$(arg profile_csv)"/>
+    <param name="scan_gate_mode" value="$(arg scan_gate_mode)"/>
+    <param name="scan_pose_sync" value="$(arg scan_pose_sync)"/>
+    <param name="scan_admission_period" value="$(arg scan_admission_period)"/>
+    <param name="publish_strict" value="$(arg publish_strict)"/>
+  </node>
+</launch>
