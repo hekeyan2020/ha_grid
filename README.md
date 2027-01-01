@@ -61,8 +61,12 @@ source devel/setup.bash
 |---|---|---|
 | `grid_topic` (default `/projected_map`) | `nav_msgs/OccupancyGrid` | Shared grid, values -1 (unknown), 0 (free), 100 (occupied) |
 
-**Frames and heights.** All z values are sensor-centered: the height above ground of a point
-is computed as $z + h_s$ (`sensor_height`). The grid is `map_width` x `map_height` meters,
+**Frames and heights.** All z values are sensor-centered. The default height above ground of a
+point is $z + h_s$ (`sensor_height`). Registered map clouds are often expressed in a start
+frame, so after the vehicles leave the origin the ground is no longer at $-h_s$. The height
+classifier therefore fits the dominant low plane of the current cloud. If the plane height at
+the cloud median disagrees with $-h_s$ by more than $0.15$ m, height is measured above that
+plane; otherwise the $z + h_s$ band is kept. The grid is `map_width` x `map_height` meters,
 centered on the origin of `global_frame`.
 
 **Multiple vehicles.** Set `robot_count` (1 to 6) and give the per-vehicle topics either as
