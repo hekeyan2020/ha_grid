@@ -30,15 +30,16 @@ listed below, so it can be attached to any SLAM or C-SLAM system that provides t
 ## Requirements
 
 - ROS 1 Noetic (tested on Ubuntu 20.04; also builds against Noetic on Ubuntu 22.04).
-- PCL >= 1.7, `pcl_ros`, `tf2_geometry_msgs`.
+- PCL >= 1.7, `pcl_ros`, `tf2_geometry_msgs`, Eigen3.
 
 ## Build
 
-The public repository currently distributes the source as a zip archive. Download that archive, unzip it, and place the package directory at `~/ha_ws/src/ha_grid`.
+The repository root is the ROS package. Clone it into a catkin workspace, or unzip `ha_grid_github.zip` so that `package.xml` is at `~/ha_ws/src/ha_grid/package.xml`.
 
 ```bash
 mkdir -p ~/ha_ws/src
-# unzip the downloaded archive so that the package is ~/ha_ws/src/ha_grid
+git clone https://github.com/hekeyan2020/ha_grid.git ~/ha_ws/src/ha_grid
+# or: unzip ha_grid_github.zip into ~/ha_ws/src so that the package directory is ~/ha_ws/src/ha_grid
 cd ~/ha_ws
 rosdep install --from-paths src --ignore-src -y
 catkin_make -DCMAKE_BUILD_TYPE=Release
