@@ -1,206 +1,206 @@
 # HA-Grid and maintenance-policy runs reported in the paper (replay datasets). Line: <dataset> <run> [ENV=val ...] [launch_arg:=val ...]
-carla_team ha_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team abl_sh_lat_1_v3 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-carla_team abl_pv_lat_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-carla_team abl_sh_cap_1_v3 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-carla_team abl_pv_cap_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-carla_team abl_pv_lat_02_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
-carla_team none_v3 maintenance_mode:=none publish_strict:=false
-carla_team decay2_v3 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
-carla_team decay5_v3 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
-carla_team decay10_v3 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
-carla_team expiry2_v3 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
-carla_team expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
-carla_team expiry10_v3 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
-carla_team csf_none_v3 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
-carla_team csf_ha_v3 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team csf_decay5_v3 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
-carla_team csf_expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
-carla_auto ha_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_auto abl_sh_lat_1_v3 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-carla_auto abl_pv_lat_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-carla_auto abl_sh_cap_1_v3 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-carla_auto abl_pv_cap_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-carla_auto abl_pv_lat_02_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
-carla_auto none_v3 maintenance_mode:=none publish_strict:=false
-carla_auto decay2_v3 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
-carla_auto decay5_v3 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
-carla_auto decay10_v3 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
-carla_auto expiry2_v3 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
-carla_auto expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
-carla_auto expiry10_v3 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
-carla_auto csf_none_v3 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
-carla_auto csf_ha_v3 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_auto csf_decay5_v3 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
-carla_auto csf_expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
-indoor1 ha_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 abl_sh_lat_1_v3 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-indoor1 abl_pv_lat_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-indoor1 abl_sh_cap_1_v3 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-indoor1 abl_pv_cap_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-indoor1 abl_pv_lat_02_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
-indoor1 none_v3 maintenance_mode:=none publish_strict:=false
-indoor1 decay2_v3 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
-indoor1 decay5_v3 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
-indoor1 decay10_v3 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
-indoor1 expiry2_v3 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
-indoor1 expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
-indoor1 expiry10_v3 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
-indoor1 csf_none_v3 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
-indoor1 csf_ha_v3 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 csf_decay5_v3 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
-indoor1 csf_expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
-indoor2 ha_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor2 abl_sh_lat_1_v3 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-indoor2 abl_pv_lat_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-indoor2 abl_sh_cap_1_v3 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-indoor2 abl_pv_cap_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-indoor2 abl_pv_lat_02_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
-indoor2 none_v3 maintenance_mode:=none publish_strict:=false
-indoor2 decay2_v3 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
-indoor2 decay5_v3 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
-indoor2 decay10_v3 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
-indoor2 expiry2_v3 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
-indoor2 expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
-indoor2 expiry10_v3 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
-indoor2 csf_none_v3 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
-indoor2 csf_ha_v3 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor2 csf_decay5_v3 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
-indoor2 csf_expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
-s3e_lab2 ha_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 abl_sh_lat_1_v3 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-s3e_lab2 abl_pv_lat_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-s3e_lab2 abl_sh_cap_1_v3 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-s3e_lab2 abl_pv_cap_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-s3e_lab2 abl_pv_lat_02_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 none_v3 maintenance_mode:=none publish_strict:=false
-s3e_lab2 decay2_v3 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
-s3e_lab2 decay5_v3 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
-s3e_lab2 decay10_v3 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
-s3e_lab2 expiry2_v3 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
-s3e_lab2 expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
-s3e_lab2 expiry10_v3 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
-s3e_lab2 csf_none_v3 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
-s3e_lab2 csf_ha_v3 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 csf_decay5_v3 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
-s3e_lab2 csf_expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
-s3e_play2 ha_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_play2 abl_sh_lat_1_v3 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-s3e_play2 abl_pv_lat_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
-s3e_play2 abl_sh_cap_1_v3 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-s3e_play2 abl_pv_cap_1_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-s3e_play2 abl_pv_lat_02_v3 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
-s3e_play2 none_v3 maintenance_mode:=none publish_strict:=false
-s3e_play2 decay2_v3 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
-s3e_play2 decay5_v3 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
-s3e_play2 decay10_v3 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
-s3e_play2 expiry2_v3 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
-s3e_play2 expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
-s3e_play2 expiry10_v3 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
-s3e_play2 csf_none_v3 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
-s3e_play2 csf_ha_v3 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_play2 csf_decay5_v3 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
-s3e_play2 csf_expiry5_v3 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
-carla_team ru2_v3 dynamic_update_radius:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team ru5_v3 dynamic_update_radius:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team ru8_v3 dynamic_update_radius:=8.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team tu0.1_v3 dynamic_update_period:=0.1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.1 publish_strict:=false
-carla_team tu0.5_v3 dynamic_update_period:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
-carla_team tu1.0_v3 dynamic_update_period:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-carla_team fpub0.5_v3 publish_rate:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team fpub2.0_v3 publish_rate:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team fpub5.0_v3 publish_rate:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team ta0.5_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
-carla_team ta1.0_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-carla_team tauo0.35_v3 obstacle_threshold:=0.35 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team tauo0.45_v3 obstacle_threshold:=0.45 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team tauo0.6_v3 obstacle_threshold:=0.6 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team taumax1.0_v3 max_obstacle_height:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team taumax2.0_v3 max_obstacle_height:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team fe_ransac_v3 ground_seg_method:=ransac scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team fe_pmf_v3 ground_seg_method:=pmf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team fe_local_plane_v3 ground_seg_method:=local_plane scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.05_dil0_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.05_dil1_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.05_dil2_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.1_dil0_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.1_dil1_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.1_dil2_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.2_dil0_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.2_dil1_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.2_dil2_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.3_dil0_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.3_dil1_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0.3_dil2_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0_dil1_v3 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team noise0_dil2_v3 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 ru2_v3 dynamic_update_radius:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 ru5_v3 dynamic_update_radius:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 ru8_v3 dynamic_update_radius:=8.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 tu0.1_v3 dynamic_update_period:=0.1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.1 publish_strict:=false
-indoor1 tu0.5_v3 dynamic_update_period:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
-indoor1 tu1.0_v3 dynamic_update_period:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-indoor1 fpub0.5_v3 publish_rate:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 fpub2.0_v3 publish_rate:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 fpub5.0_v3 publish_rate:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 ta0.5_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
-indoor1 ta1.0_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-indoor1 tauo0.35_v3 obstacle_threshold:=0.35 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 tauo0.45_v3 obstacle_threshold:=0.45 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 tauo0.6_v3 obstacle_threshold:=0.6 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 taumax1.0_v3 max_obstacle_height:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 taumax2.0_v3 max_obstacle_height:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 fe_ransac_v3 ground_seg_method:=ransac scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 fe_pmf_v3 ground_seg_method:=pmf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 fe_local_plane_v3 ground_seg_method:=local_plane scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.05_dil0_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.05_dil1_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.05_dil2_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.1_dil0_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.1_dil1_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.1_dil2_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.2_dil0_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.2_dil1_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.2_dil2_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.3_dil0_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.3_dil1_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0.3_dil2_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0_dil1_v3 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 noise0_dil2_v3 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 ru2_v3 dynamic_update_radius:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 ru5_v3 dynamic_update_radius:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 ru8_v3 dynamic_update_radius:=8.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 tu0.1_v3 dynamic_update_period:=0.1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.1 publish_strict:=false
-s3e_lab2 tu0.5_v3 dynamic_update_period:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
-s3e_lab2 tu1.0_v3 dynamic_update_period:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-s3e_lab2 fpub0.5_v3 publish_rate:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 fpub2.0_v3 publish_rate:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 fpub5.0_v3 publish_rate:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 ta0.5_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
-s3e_lab2 ta1.0_v3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
-s3e_lab2 tauo0.35_v3 obstacle_threshold:=0.35 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 tauo0.45_v3 obstacle_threshold:=0.45 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 tauo0.6_v3 obstacle_threshold:=0.6 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 taumax1.0_v3 max_obstacle_height:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 taumax2.0_v3 max_obstacle_height:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 fe_ransac_v3 ground_seg_method:=ransac scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 fe_pmf_v3 ground_seg_method:=pmf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 fe_local_plane_v3 ground_seg_method:=local_plane scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.05_dil0_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.05_dil1_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.05_dil2_v3 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.1_dil0_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.1_dil1_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.1_dil2_v3 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.2_dil0_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.2_dil1_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.2_dil2_v3 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.3_dil0_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.3_dil1_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0.3_dil2_v3 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0_dil1_v3 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 noise0_dil2_v3 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_team nr3_v3 NR=3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-carla_auto nr3_v3 NR=3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-indoor1 nr2_v3 NR=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
-s3e_lab2 nr2_v3 NR=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team ha_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team abl_sh_lat_1_h4 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+carla_team abl_pv_lat_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+carla_team abl_sh_cap_1_h4 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+carla_team abl_pv_cap_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+carla_team abl_pv_lat_02_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
+carla_team none_h4 maintenance_mode:=none publish_strict:=false
+carla_team decay2_h4 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
+carla_team decay5_h4 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
+carla_team decay10_h4 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
+carla_team expiry2_h4 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
+carla_team expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
+carla_team expiry10_h4 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
+carla_team csf_none_h4 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
+carla_team csf_ha_h4 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team csf_decay5_h4 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
+carla_team csf_expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
+carla_auto ha_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_auto abl_sh_lat_1_h4 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+carla_auto abl_pv_lat_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+carla_auto abl_sh_cap_1_h4 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+carla_auto abl_pv_cap_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+carla_auto abl_pv_lat_02_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
+carla_auto none_h4 maintenance_mode:=none publish_strict:=false
+carla_auto decay2_h4 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
+carla_auto decay5_h4 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
+carla_auto decay10_h4 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
+carla_auto expiry2_h4 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
+carla_auto expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
+carla_auto expiry10_h4 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
+carla_auto csf_none_h4 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
+carla_auto csf_ha_h4 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_auto csf_decay5_h4 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
+carla_auto csf_expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
+indoor1 ha_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 abl_sh_lat_1_h4 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+indoor1 abl_pv_lat_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+indoor1 abl_sh_cap_1_h4 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+indoor1 abl_pv_cap_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+indoor1 abl_pv_lat_02_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
+indoor1 none_h4 maintenance_mode:=none publish_strict:=false
+indoor1 decay2_h4 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
+indoor1 decay5_h4 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
+indoor1 decay10_h4 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
+indoor1 expiry2_h4 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
+indoor1 expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
+indoor1 expiry10_h4 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
+indoor1 csf_none_h4 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
+indoor1 csf_ha_h4 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 csf_decay5_h4 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
+indoor1 csf_expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
+indoor2 ha_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor2 abl_sh_lat_1_h4 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+indoor2 abl_pv_lat_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+indoor2 abl_sh_cap_1_h4 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+indoor2 abl_pv_cap_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+indoor2 abl_pv_lat_02_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
+indoor2 none_h4 maintenance_mode:=none publish_strict:=false
+indoor2 decay2_h4 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
+indoor2 decay5_h4 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
+indoor2 decay10_h4 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
+indoor2 expiry2_h4 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
+indoor2 expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
+indoor2 expiry10_h4 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
+indoor2 csf_none_h4 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
+indoor2 csf_ha_h4 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor2 csf_decay5_h4 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
+indoor2 csf_expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
+s3e_lab2 ha_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 abl_sh_lat_1_h4 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+s3e_lab2 abl_pv_lat_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+s3e_lab2 abl_sh_cap_1_h4 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+s3e_lab2 abl_pv_cap_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+s3e_lab2 abl_pv_lat_02_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 none_h4 maintenance_mode:=none publish_strict:=false
+s3e_lab2 decay2_h4 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
+s3e_lab2 decay5_h4 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
+s3e_lab2 decay10_h4 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
+s3e_lab2 expiry2_h4 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
+s3e_lab2 expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
+s3e_lab2 expiry10_h4 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
+s3e_lab2 csf_none_h4 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
+s3e_lab2 csf_ha_h4 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 csf_decay5_h4 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
+s3e_lab2 csf_expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
+s3e_play2 ha_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_play2 abl_sh_lat_1_h4 scan_gate_mode:=shared scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+s3e_play2 abl_pv_lat_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=1.0 publish_strict:=false
+s3e_play2 abl_sh_cap_1_h4 scan_gate_mode:=shared scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+s3e_play2 abl_pv_cap_1_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+s3e_play2 abl_pv_lat_02_h4 scan_gate_mode:=per_robot scan_pose_sync:=false scan_admission_period:=0.2 publish_strict:=false
+s3e_play2 none_h4 maintenance_mode:=none publish_strict:=false
+s3e_play2 decay2_h4 maintenance_mode:=decay t_decay:=2.0 publish_strict:=false
+s3e_play2 decay5_h4 maintenance_mode:=decay t_decay:=5.0 publish_strict:=false
+s3e_play2 decay10_h4 maintenance_mode:=decay t_decay:=10.0 publish_strict:=false
+s3e_play2 expiry2_h4 maintenance_mode:=expiry t_expiry:=2.0 publish_strict:=false
+s3e_play2 expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 publish_strict:=false
+s3e_play2 expiry10_h4 maintenance_mode:=expiry t_expiry:=10.0 publish_strict:=false
+s3e_play2 csf_none_h4 maintenance_mode:=none ground_seg_method:=csf publish_strict:=false
+s3e_play2 csf_ha_h4 ground_seg_method:=csf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_play2 csf_decay5_h4 maintenance_mode:=decay t_decay:=5.0 ground_seg_method:=csf publish_strict:=false
+s3e_play2 csf_expiry5_h4 maintenance_mode:=expiry t_expiry:=5.0 ground_seg_method:=csf publish_strict:=false
+carla_team ru2_h4 dynamic_update_radius:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team ru5_h4 dynamic_update_radius:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team ru8_h4 dynamic_update_radius:=8.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team tu0.1_h4 dynamic_update_period:=0.1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.1 publish_strict:=false
+carla_team tu0.5_h4 dynamic_update_period:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
+carla_team tu1.0_h4 dynamic_update_period:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+carla_team fpub0.5_h4 publish_rate:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team fpub2.0_h4 publish_rate:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team fpub5.0_h4 publish_rate:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team ta0.5_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
+carla_team ta1.0_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+carla_team tauo0.35_h4 obstacle_threshold:=0.35 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team tauo0.45_h4 obstacle_threshold:=0.45 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team tauo0.6_h4 obstacle_threshold:=0.6 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team taumax1.0_h4 max_obstacle_height:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team taumax2.0_h4 max_obstacle_height:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team fe_ransac_h4 ground_seg_method:=ransac scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team fe_pmf_h4 ground_seg_method:=pmf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team fe_local_plane_h4 ground_seg_method:=local_plane scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.05_dil0_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.05_dil1_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.05_dil2_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.1_dil0_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.1_dil1_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.1_dil2_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.2_dil0_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.2_dil1_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.2_dil2_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.3_dil0_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.3_dil1_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0.3_dil2_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0_dil1_h4 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team noise0_dil2_h4 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 ru2_h4 dynamic_update_radius:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 ru5_h4 dynamic_update_radius:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 ru8_h4 dynamic_update_radius:=8.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 tu0.1_h4 dynamic_update_period:=0.1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.1 publish_strict:=false
+indoor1 tu0.5_h4 dynamic_update_period:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
+indoor1 tu1.0_h4 dynamic_update_period:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+indoor1 fpub0.5_h4 publish_rate:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 fpub2.0_h4 publish_rate:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 fpub5.0_h4 publish_rate:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 ta0.5_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
+indoor1 ta1.0_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+indoor1 tauo0.35_h4 obstacle_threshold:=0.35 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 tauo0.45_h4 obstacle_threshold:=0.45 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 tauo0.6_h4 obstacle_threshold:=0.6 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 taumax1.0_h4 max_obstacle_height:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 taumax2.0_h4 max_obstacle_height:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 fe_ransac_h4 ground_seg_method:=ransac scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 fe_pmf_h4 ground_seg_method:=pmf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 fe_local_plane_h4 ground_seg_method:=local_plane scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.05_dil0_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.05_dil1_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.05_dil2_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.1_dil0_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.1_dil1_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.1_dil2_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.2_dil0_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.2_dil1_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.2_dil2_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.3_dil0_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.3_dil1_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0.3_dil2_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0_dil1_h4 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 noise0_dil2_h4 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 ru2_h4 dynamic_update_radius:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 ru5_h4 dynamic_update_radius:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 ru8_h4 dynamic_update_radius:=8.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 tu0.1_h4 dynamic_update_period:=0.1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.1 publish_strict:=false
+s3e_lab2 tu0.5_h4 dynamic_update_period:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
+s3e_lab2 tu1.0_h4 dynamic_update_period:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+s3e_lab2 fpub0.5_h4 publish_rate:=0.5 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 fpub2.0_h4 publish_rate:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 fpub5.0_h4 publish_rate:=5.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 ta0.5_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.5 publish_strict:=false
+s3e_lab2 ta1.0_h4 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=1.0 publish_strict:=false
+s3e_lab2 tauo0.35_h4 obstacle_threshold:=0.35 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 tauo0.45_h4 obstacle_threshold:=0.45 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 tauo0.6_h4 obstacle_threshold:=0.6 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 taumax1.0_h4 max_obstacle_height:=1.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 taumax2.0_h4 max_obstacle_height:=2.0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 fe_ransac_h4 ground_seg_method:=ransac scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 fe_pmf_h4 ground_seg_method:=pmf scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 fe_local_plane_h4 ground_seg_method:=local_plane scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.05_dil0_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.05_dil1_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.05_dil2_h4 SXY=0.05 SYAW=0.5 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.1_dil0_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.1_dil1_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.1_dil2_h4 SXY=0.1 SYAW=1.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.2_dil0_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.2_dil1_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.2_dil2_h4 SXY=0.2 SYAW=2.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.3_dil0_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=0 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.3_dil1_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0.3_dil2_h4 SXY=0.3 SYAW=3.0 SEED=1 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0_dil1_h4 veto_dilation_cells:=1 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 noise0_dil2_h4 veto_dilation_cells:=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_team nr3_h4 NR=3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+carla_auto nr3_h4 NR=3 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+indoor1 nr2_h4 NR=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false
+s3e_lab2 nr2_h4 NR=2 scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2 publish_strict:=false

@@ -36,7 +36,7 @@ python3 build_ref.py indoor1                      # offline reference (static ob
 python3 batch.py jobs/hagrid_runs.txt 4           # HA-Grid and maintenance-policy runs
 bash reanalyze.sh indoor1                         # analyze.py on every run of the dataset
 bash summary.sh                                   # -> results/summary.csv
-python3 bound_check.py 1.5 ha_v3                  # staleness bound (Eq. 15) on departure episodes
+python3 bound_check.py 1.5 ha_h4                  # staleness bound (Eq. 15) on departure episodes
 python3 ds_stats.py indoor1 indoor2               # dataset statistics (Sec. IV-A)
 ```
 
@@ -51,7 +51,7 @@ admission period 1/f_pub, strict publication); the job lists set the final confi
 explicitly (`scan_gate_mode:=per_robot scan_pose_sync:=true scan_admission_period:=0.2
 publish_strict:=false`), so the runs are reproduced exactly with the released node.
 
-Run names: `ha_v3` HA-Grid; `none_v3`, `decayX_v3`, `expiryX_v3` other maintenance policies;
+Run names: `ha_h4` HA-Grid with the start-frame plane fallback; `none_h4`, `decayX_h4`, `expiryX_h4` other maintenance policies;
 `abl_*` scan admission ablation; `fe_*`, `csf_*` matched front-ends; `ru*`, `tu*`, `ta*`,
 `fpub*`, `tauo*`, `taumax*` sensitivity; `noise*_dil*` registration noise and veto dilation;
 `nr*` team size.

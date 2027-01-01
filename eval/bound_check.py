@@ -6,7 +6,7 @@ usage: bound_check.py [B=1.5] [runs...]"""
 import csv, os, sys, numpy as np
 W = os.path.join(os.path.expanduser(os.environ.get('HAGRID_EVAL_ROOT', '~/hagrid_eval')), 'results')
 B = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5
-RUNS = sys.argv[2:] or ['ha_v3', 'abl_sh_lat_1_v3', 'decay2_v3']
+RUNS = sys.argv[2:] or ['ha_h4', 'abl_sh_lat_1_h4', 'decay2_h4']
 for ds in ('indoor1', 'indoor2', 's3e_lab2', 's3e_play2', 'carla_auto'):
     for run in RUNS:
         try:
