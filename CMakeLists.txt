@@ -19,6 +19,7 @@ find_package(catkin REQUIRED COMPONENTS
   tf2_geometry_msgs
 )
 find_package(PCL 1.7 REQUIRED)
+find_package(Eigen3 REQUIRED)
 
 catkin_package(
   CATKIN_DEPENDS roscpp sensor_msgs nav_msgs geometry_msgs pcl_ros tf2 tf2_ros tf2_geometry_msgs
@@ -28,6 +29,7 @@ include_directories(
   include
   ${catkin_INCLUDE_DIRS}
   ${PCL_INCLUDE_DIRS}
+  ${EIGEN3_INCLUDE_DIR}
 )
 
 add_executable(pointcloud_to_2d_grid src/pointcloud_to_2d_grid.cpp)

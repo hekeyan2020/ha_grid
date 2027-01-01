@@ -9,7 +9,7 @@ map_height: 100.0          # H [m]
 ground_seg_method: height  # height (paper) | ransac | pmf | local_plane | csf
 min_z: -1.5                # z_min [m], sensor-centered z
 max_z: 2.0                 # z_max [m]
-sensor_height: 0.80        # h_s [m], shared by the fleet; height above ground = z + h_s
+sensor_height: 0.80        # h_s [m], shared by the fleet; default height band is z + h_s, with a start-frame plane fallback
 voxel_leaf_size: 0.05      # l [m]
 obstacle_threshold: 0.25   # tau_o [m]
 max_obstacle_height: 1.5   # tau_max [m], points above are ignored (overhangs, canopy)

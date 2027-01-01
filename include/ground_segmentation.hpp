@@ -20,6 +20,8 @@
 #include <pcl/sample_consensus/method_types.h>
 #include <pcl/sample_consensus/model_types.h>
 
+#include <Eigen/Dense>
+
 namespace ground_seg {
 
 enum class Method {
@@ -37,7 +39,8 @@ enum class Label {
 };
 
 struct Params {
-  // Shared: point.z is relative to sensor; height_above_ground = z + sensor_height
+  // Shared: point.z is relative to sensor; default height_above_ground = z + sensor_height,
+  // with a start-frame plane fallback when the fitted ground disagrees with -sensor_height.
   double sensor_height = 0.0;
   double obstacle_threshold = 0.15;
   double max_obstacle_height = 2.0;
@@ -105,12 +108,122 @@ inline Label labelByHeightBand(double h, const Params& params) {
   return Label::Ignore;
 }
 
+// Registered map clouds are often expressed in a start frame, so ground z is not
+// always -sensor_height. Fit the dominant low plane and, when that plane disagrees
+// with the sensor-height convention, measure the same height band above the plane.
+inline bool fitDominantGroundPlane(const pcl::PointCloud<pcl::PointXYZ>::ConstPtr& cloud,
+                                   double& a, double& b, double& c,
+                                   double& median_x, double& median_y) {
+  std::vector<double> zs, xs, ys;
+  zs.reserve(cloud->size());
+  xs.reserve(cloud->size());
+  ys.reserve(cloud->size());
+  for (const auto& p : cloud->points) {
+    if (!std::isfinite(p.x) || !std::isfinite(p.y) || !std::isfinite(p.z)) continue;
+    xs.push_back(p.x);
+    ys.push_back(p.y);
+    zs.push_back(p.z);
+  }
+  if (zs.size() < 50) return false;
+
+  std::vector<double> zsorted = zs;
+  const size_t i2 = static_cast<size_t>(0.02 * (zsorted.size() - 1));
+  const size_t i60 = static_cast<size_t>(0.60 * (zsorted.size() - 1));
+  std::nth_element(zsorted.begin(), zsorted.begin() + static_cast<long>(i2), zsorted.end());
+  const double z_lo = zsorted[i2];
+  std::nth_element(zsorted.begin(), zsorted.begin() + static_cast<long>(i60), zsorted.end());
+  const double z_hi = zsorted[i60];
+  if (!(z_hi > z_lo)) return false;
+
+  const double bin = 0.05;
+  const int nb = std::max(1, static_cast<int>(std::ceil((z_hi - z_lo) / bin)));
+  std::vector<int> hist(static_cast<size_t>(nb), 0);
+  for (double z : zs) {
+    if (z < z_lo || z > z_hi) continue;
+    int k = static_cast<int>((z - z_lo) / bin);
+    if (k < 0) k = 0;
+    if (k >= nb) k = nb - 1;
+    hist[static_cast<size_t>(k)] += 1;
+  }
+  int best = 0;
+  for (int k = 1; k < nb; ++k) {
+    if (hist[static_cast<size_t>(k)] > hist[static_cast<size_t>(best)]) best = k;
+  }
+  const double z_peak = z_lo + (static_cast<double>(best) + 0.5) * bin;
+
+  std::vector<char> cand(cloud->size(), 0);
+  size_t n_cand = 0;
+  for (size_t i = 0; i < cloud->size(); ++i) {
+    const auto& p = cloud->points[i];
+    if (!std::isfinite(p.x) || !std::isfinite(p.y) || !std::isfinite(p.z)) continue;
+    if (std::abs(static_cast<double>(p.z) - z_peak) <= 0.18) {
+      cand[i] = 1;
+      ++n_cand;
+    }
+  }
+  if (n_cand < 40) return false;
+
+  std::vector<char> sel = cand;
+  for (int iter = 0; iter < 4; ++iter) {
+    double sxx = 0, sxy = 0, sx = 0, syy = 0, sy = 0, sz = 0, sxz = 0, syz = 0, n = 0;
+    for (size_t i = 0; i < cloud->size(); ++i) {
+      if (!sel[i]) continue;
+      const auto& p = cloud->points[i];
+      const double x = p.x, y = p.y, z = p.z;
+      sxx += x * x; sxy += x * y; sx += x;
+      syy += y * y; sy += y; sz += z;
+      sxz += x * z; syz += y * z; n += 1.0;
+    }
+    if (n < 40) return false;
+    // Solve normal equations for z = a x + b y + c.
+    Eigen::Matrix3d M;
+    M << sxx, sxy, sx,
+         sxy, syy, sy,
+         sx, sy, n;
+    Eigen::Vector3d rhs(sxz, syz, sz);
+    const Eigen::Vector3d abc = M.ldlt().solve(rhs);
+    if (!abc.allFinite()) return false;
+    a = abc[0];
+    b = abc[1];
+    c = abc[2];
+    n_cand = 0;
+    for (size_t i = 0; i < cloud->size(); ++i) {
+      sel[i] = 0;
+      if (!cand[i]) continue;
+      const auto& p = cloud->points[i];
+      const double resid = static_cast<double>(p.z) - (a * p.x + b * p.y + c);
+      if (std::abs(resid) < 0.12) {
+        sel[i] = 1;
+        ++n_cand;
+      }
+    }
+  }
+  if (n_cand < 40) return false;
+  const double tilt = std::atan(std::hypot(a, b)) * 180.0 / 3.14159265358979323846;
+  if (tilt > 12.0) return false;
+
+  std::nth_element(xs.begin(), xs.begin() + static_cast<long>(xs.size() / 2), xs.end());
+  std::nth_element(ys.begin(), ys.begin() + static_cast<long>(ys.size() / 2), ys.end());
+  median_x = xs[xs.size() / 2];
+  median_y = ys[ys.size() / 2];
+  return true;
+}
+
 inline void classifyByHeight(const pcl::PointCloud<pcl::PointXYZ>::ConstPtr& cloud,
                              const Params& params,
                              std::vector<Label>& labels) {
   labels.assign(cloud->size(), Label::Ignore);
+  double a = 0, b = 0, c = 0, mx = 0, my = 0;
+  bool use_plane = false;
+  if (fitDominantGroundPlane(cloud, a, b, c, mx, my)) {
+    const double zg = a * mx + b * my + c;
+    use_plane = std::abs(zg + params.sensor_height) > 0.15;
+  }
   for (size_t i = 0; i < cloud->size(); ++i) {
-    labels[i] = labelByHeightBand(heightAboveGround(cloud->points[i], params), params);
+    const auto& p = cloud->points[i];
+    const double h = use_plane ? (static_cast<double>(p.z) - (a * p.x + b * p.y + c))
+                               : heightAboveGround(p, params);
+    labels[i] = labelByHeightBand(h, params);
   }
 }
 
